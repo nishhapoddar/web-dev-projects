@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="./health.css">
+  <style>
+    body{
+        text-align: center;
+    }
+    /* Some basic styling for demonstration purposes */
+    #contactForm {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    #contactForm input,
+    #contactForm textarea {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 8px;
+    }
+    #contactForm button {
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    #contactForm button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <nav><h1>Health Analysis Census</h1>
+    <ul>
+      <li><a href="./index.html" id="home">Home</a></li>
+      <li><a href="./health_contact.html" id="contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <h1>Patient Management</h1>
+  
+  <h2>Add Patient</h2>
+  <form id="patientForm">
+    <div>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+      <label>Gender</label>
+      <input type="radio" name="gender" value="Male" required> Male
+      <input type="radio" name="gender" value="Female" required> Female
+    </div>
+    <div>
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" required>
+    </div>
+    <div>
+      <label for="condition">Condition</label>
+      <select id="condition" name="condition" required>
+        <option value="">Select Condition</option>
+        <option value="Diabetes">Diabetes</option>
+        <option value="Thyroid">Thyroid</option>
+        <option value="High Blood Pressure">High Blood Pressure</option>
+      </select>
+    </div>
+    <button type="button" id="addPatient">Add Patient</button>
+  </form>
+
+  <h2>Report</h2>
+  <div id="report"></div>
+
+  <h2>Search Condition</h2>
+  <div>
+    <label for="conditionInput">Enter Condition Name</label>
+    <input type="text" id="conditionInput" name="conditionInput" placeholder="e.g., Diabetes">
+    <button id="btnSearch">Search</button>
+  </div>
+  <div id="result"></div>
+
+  <script src="./health.js"></script>
+</body>
+</html>
